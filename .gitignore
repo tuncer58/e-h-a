@@ -1,0 +1,22 @@
+# Ortam değişkenleri
+.env
+.env.*
+!.env.example
+
+# Python sanal ortamları ve önbellekler
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.tmp
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# IDE dosyaları
+.vscode/
+.idea/
+
+# Not: state.json GitHub Actions tarafından takip edilir ve burada hariç tutulmaz.
