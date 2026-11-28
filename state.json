@@ -1,5 +1,5 @@
 {
-  "active_mode": "makro",
+  "active_mode": "acil",
   "seen_hashes": [
     "38bcc9513c481e3ee6ec77ef8308c3022f14a077f447c5b9142136ff54c0b891",
     "d488331af89eac850a030072d74b284e3498996358f4f223b9fdf1985a09732f",
@@ -68,6 +68,6 @@
     "6132610c7ab19dcae7199fde4a8b9b93c0edf7ca185fad48b6878de463ef7b7d",
     "24f3c85a166c0c7bb88ad4bb5af526f010d297bc4a028327a1c5de011edf81bc"
   ],
-  "last_update_id": 121413993,
-  "last_run_at": "2026-11-28T22:27:06+00:00"
+  "last_update_id": 121413998,
+  "last_run_at": "2026-11-28T23:09:59+00:00"
 }
